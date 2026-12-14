@@ -1,0 +1,46 @@
+[
+  {
+    "id": "6205504762937344",
+    "browser_name": "chrome",
+    "browser_version": "161.0.8216.0",
+    "os_name": "linux",
+    "os_version": "22.04",
+    "revision": "c154e12b61",
+    "full_revision_hash": "c154e12b61df783fb65da501f1b414c4a35db3bb",
+    "created_at": "2026-12-13T23:09:44.573223+00:00",
+    "time_start": "2026-12-13T21:32:32.305000+00:00",
+    "results_url": "https://storage.googleapis.com/wptd/c154e12b61df783fb65da501f1b414c4a35db3bb/chrome-161.0.8216.0-linux-22.04-459ea4f91b-summary_v2.json.gz",
+    "time_end": "2026-12-13T23:01:54.579000+00:00",
+    "raw_results_url": "https://storage.googleapis.com/wptd-results/c154e12b61df783fb65da501f1b414c4a35db3bb/chrome-161.0.8216.0-linux-22.04-459ea4f91b/report.json",
+    "labels": [
+      "canary",
+      "chrome",
+      "experimental",
+      "master",
+      "taskcluster",
+      "user:servo-wpt-sync"
+    ]
+  },
+  {
+    "id": "5163155886702592",
+    "browser_name": "firefox",
+    "browser_version": "164.0a1",
+    "os_name": "linux",
+    "os_version": "22.04",
+    "revision": "c154e12b61",
+    "full_revision_hash": "c154e12b61df783fb65da501f1b414c4a35db3bb",
+    "created_at": "2026-12-13T23:09:47.140447+00:00",
+    "time_start": "2026-12-13T21:35:56.852000+00:00",
+    "results_url": "https://storage.googleapis.com/wptd/c154e12b61df783fb65da501f1b414c4a35db3bb/firefox-164.0a1-linux-22.04-880b906228-summary_v2.json.gz",
+    "time_end": "2026-12-13T22:44:23.438000+00:00",
+    "raw_results_url": "https://storage.googleapis.com/wptd-results/c154e12b61df783fb65da501f1b414c4a35db3bb/firefox-164.0a1-linux-22.04-880b906228/report.json",
+    "labels": [
+      "experimental",
+      "firefox",
+      "master",
+      "nightly",
+      "taskcluster",
+      "user:servo-wpt-sync"
+    ]
+  }
+]
