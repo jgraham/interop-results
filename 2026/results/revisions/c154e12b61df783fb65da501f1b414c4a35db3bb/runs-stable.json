@@ -1,0 +1,64 @@
+[
+  {
+    "id": "5161845493858304",
+    "browser_name": "chrome",
+    "browser_version": "159.0.8154.59",
+    "os_name": "linux",
+    "os_version": "22.04",
+    "revision": "c154e12b61",
+    "full_revision_hash": "c154e12b61df783fb65da501f1b414c4a35db3bb",
+    "created_at": "2026-12-14T20:39:12.349323+00:00",
+    "time_start": "2026-12-14T14:05:18.379000+00:00",
+    "results_url": "https://storage.googleapis.com/wptd/c154e12b61df783fb65da501f1b414c4a35db3bb/chrome-159.0.8154.59-linux-22.04-bb9a7b60ef-summary_v2.json.gz",
+    "time_end": "2026-12-14T18:10:22.099000+00:00",
+    "raw_results_url": "https://storage.googleapis.com/wptd-results/c154e12b61df783fb65da501f1b414c4a35db3bb/chrome-159.0.8154.59-linux-22.04-bb9a7b60ef/report.json",
+    "labels": [
+      "chrome",
+      "master",
+      "stable",
+      "taskcluster",
+      "user:servo-wpt-sync"
+    ]
+  },
+  {
+    "id": "4837850072481792",
+    "browser_name": "firefox",
+    "browser_version": "162.0",
+    "os_name": "linux",
+    "os_version": "22.04",
+    "revision": "c154e12b61",
+    "full_revision_hash": "c154e12b61df783fb65da501f1b414c4a35db3bb",
+    "created_at": "2026-12-14T20:19:27.265626+00:00",
+    "time_start": "2026-12-14T18:22:08.379000+00:00",
+    "results_url": "https://storage.googleapis.com/wptd/c154e12b61df783fb65da501f1b414c4a35db3bb/firefox-162.0-linux-22.04-ecccd86824-summary_v2.json.gz",
+    "time_end": "2026-12-14T19:31:44.417000+00:00",
+    "raw_results_url": "https://storage.googleapis.com/wptd-results/c154e12b61df783fb65da501f1b414c4a35db3bb/firefox-162.0-linux-22.04-ecccd86824/report.json",
+    "labels": [
+      "firefox",
+      "master",
+      "stable",
+      "taskcluster",
+      "user:servo-wpt-sync"
+    ]
+  },
+  {
+    "id": "5139477975269376",
+    "browser_name": "safari",
+    "browser_version": "27.2 (22625.2.8.11.9)",
+    "os_name": "mac",
+    "os_version": "27.20",
+    "revision": "c154e12b61",
+    "full_revision_hash": "c154e12b61df783fb65da501f1b414c4a35db3bb",
+    "created_at": "2026-12-14T17:50:38.868347+00:00",
+    "time_start": "2026-12-14T13:56:31.362000+00:00",
+    "results_url": "https://storage.googleapis.com/wptd/c154e12b61df783fb65da501f1b414c4a35db3bb/safari-27.2__22625.2.8.11.9_-mac-27.20-308313a58e-summary_v2.json.gz",
+    "time_end": "2026-12-14T17:42:34.144000+00:00",
+    "raw_results_url": "https://storage.googleapis.com/wptd-results/c154e12b61df783fb65da501f1b414c4a35db3bb/safari-27.2__22625.2.8.11.9_-mac-27.20-308313a58e/report.json",
+    "labels": [
+      "github-actions",
+      "master",
+      "safari",
+      "stable"
+    ]
+  }
+]
