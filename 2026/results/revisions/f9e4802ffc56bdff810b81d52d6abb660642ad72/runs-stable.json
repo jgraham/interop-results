@@ -40,5 +40,25 @@
       "taskcluster",
       "user:chromium-wpt-export-bot"
     ]
+  },
+  {
+    "id": "4806861237518336",
+    "browser_name": "safari",
+    "browser_version": "27.3 (22626.1.17.11.6)",
+    "os_name": "mac",
+    "os_version": "27.30",
+    "revision": "f9e4802ffc",
+    "full_revision_hash": "f9e4802ffc56bdff810b81d52d6abb660642ad72",
+    "created_at": "2026-12-16T22:30:13.615484+00:00",
+    "time_start": "2026-12-16T19:13:49.903000+00:00",
+    "results_url": "https://storage.googleapis.com/wptd/f9e4802ffc56bdff810b81d52d6abb660642ad72/safari-27.3__22626.1.17.11.6_-mac-27.30-e0121145c3-summary_v2.json.gz",
+    "time_end": "2026-12-16T22:24:13.716000+00:00",
+    "raw_results_url": "https://storage.googleapis.com/wptd-results/f9e4802ffc56bdff810b81d52d6abb660642ad72/safari-27.3__22626.1.17.11.6_-mac-27.30-e0121145c3/report.json",
+    "labels": [
+      "github-actions",
+      "master",
+      "safari",
+      "stable"
+    ]
   }
 ]
