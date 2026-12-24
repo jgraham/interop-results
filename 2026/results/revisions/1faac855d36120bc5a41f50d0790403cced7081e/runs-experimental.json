@@ -1,0 +1,45 @@
+[
+  {
+    "id": "6314564745166848",
+    "browser_name": "chrome",
+    "browser_version": "162.0.8235.0",
+    "os_name": "linux",
+    "os_version": "22.04",
+    "revision": "1faac855d3",
+    "full_revision_hash": "1faac855d36120bc5a41f50d0790403cced7081e",
+    "created_at": "2026-12-24T07:22:19.868705+00:00",
+    "time_start": "2026-12-24T01:31:07.533000+00:00",
+    "results_url": "https://storage.googleapis.com/wptd/1faac855d36120bc5a41f50d0790403cced7081e/chrome-162.0.8235.0-linux-22.04-c708c4b1bb-summary_v2.json.gz",
+    "time_end": "2026-12-24T05:46:24.680000+00:00",
+    "raw_results_url": "https://storage.googleapis.com/wptd-results/1faac855d36120bc5a41f50d0790403cced7081e/chrome-162.0.8235.0-linux-22.04-c708c4b1bb/report.json",
+    "labels": [
+      "canary",
+      "chrome",
+      "experimental",
+      "master",
+      "taskcluster",
+      "user:moz-wptsync-bot"
+    ]
+  },
+  {
+    "id": "5139547592327168",
+    "browser_name": "safari",
+    "browser_version": "259 preview",
+    "os_name": "mac",
+    "os_version": "27.30",
+    "revision": "1faac855d3",
+    "full_revision_hash": "1faac855d36120bc5a41f50d0790403cced7081e",
+    "created_at": "2026-12-24T07:30:30.183346+00:00",
+    "time_start": "2026-12-24T03:41:16.555000+00:00",
+    "results_url": "https://storage.googleapis.com/wptd/1faac855d36120bc5a41f50d0790403cced7081e/safari-259_preview-mac-27.30-b5b7c6c27d-summary_v2.json.gz",
+    "time_end": "2026-12-24T07:21:21.806000+00:00",
+    "raw_results_url": "https://storage.googleapis.com/wptd-results/1faac855d36120bc5a41f50d0790403cced7081e/safari-259_preview-mac-27.30-b5b7c6c27d/report.json",
+    "labels": [
+      "experimental",
+      "github-actions",
+      "master",
+      "preview",
+      "safari"
+    ]
+  }
+]
